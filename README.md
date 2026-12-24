@@ -12,7 +12,15 @@ A collection of my introductory Programming Fundamentals coursework in C++, orga
 | Combined labs 6–10 | 7 | Hollow shapes, numeric triangles and pyramids, diamond patterns and palindrome detection |
 | **Total** | **35** | Independent C++ source files |
 
-## Getting started
+## Local run setup
+
+Clone the repository (or download its ZIP and open the extracted folder):
+
+```sh
+git clone https://github.com/fahadjavaid114/Programming-Fundamentals-cpp-Practice.git
+cd Programming-Fundamentals-cpp-Practice
+```
+
 
 Use any C++17-compatible compiler. Each source file has its own entry point and must be compiled separately.
 
